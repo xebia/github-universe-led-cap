@@ -123,7 +123,7 @@ BLE bridge); they do not request camera/microphone access.
 To run the same smoke tests against the deployed app, including its subdirectory:
 
 ```powershell
-$env:PLAYWRIGHT_BASE_URL = 'https://harrybin.de/iledcolor-app-native-added/'
+$env:PLAYWRIGHT_BASE_URL = 'https://xebia.github.io/github-universe-led-cap/'
 npm run e2e:smoke
 Remove-Item Env:\PLAYWRIGHT_BASE_URL
 ```
