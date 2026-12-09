@@ -9,7 +9,7 @@ on:
       base_url:
         description: Deployed app URL (including its subdirectory)
         required: true
-        default: https://harrybin.de/iledcolor-app-native-added/
+        default: https://xebia.github.io/github-universe-led-cap/
         type: string
   schedule:
     - cron: '23 6 * * *'
@@ -60,7 +60,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      PLAYWRIGHT_BASE_URL: ${{ inputs.base_url || 'https://harrybin.de/iledcolor-app-native-added/' }}
+      PLAYWRIGHT_BASE_URL: ${{ inputs.base_url || 'https://xebia.github.io/github-universe-led-cap/' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
